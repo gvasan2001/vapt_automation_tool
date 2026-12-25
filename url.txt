@@ -1,0 +1,2 @@
+https://nmap.org/
+https://preview.owasp-juice.shop
